@@ -1,0 +1,530 @@
+{
+  "dataset": "zh-text-1",
+  "rules_sha256": "88ddd998ba85fb84b5185f103496e0a660998ba371a6f50873b204dbbe6d67e3",
+  "source_sha256": "dae924bb1f500b33042d0db92f7327f4e90c63ed077be95099f4a8ddc36f396a",
+  "dataset_sha256": "a3dd54366bc406d492db5cf2274d641080e059de20f90ff65c9fde3588b42ecd",
+  "questions_sha256": "55a0a3a570ef0d58dc3991d76120820579a233cf3ffe2d0c6c2275d04324ec14",
+  "performance": {
+    "device": "arm64",
+    "os": "Darwin",
+    "os_release": "27.3.0",
+    "python": "3.11.15",
+    "sqlite": "3.50.4",
+    "packages": {
+      "reportlab": "4.4.7",
+      "pypdf": "6.4.2"
+    },
+    "backend": "rules",
+    "model_file": null,
+    "quantization": null,
+    "context_length": null,
+    "cold_start_ms": null,
+    "archive_ms": 137.24070900207153,
+    "samples": 66,
+    "median_ms": 0.08287450145871844,
+    "p95_ms": 0.12970800162293017,
+    "first_query_ms": 1.365165997412987,
+    "latencies_ms": [
+      1.365165997412987,
+      0.12687499838648364,
+      0.017750000552041456,
+      0.04012499994132668,
+      0.09800000043469481,
+      0.0915829987206962,
+      0.1125839989981614,
+      0.09316599971498363,
+      0.0971669978753198,
+      0.08729099863558076,
+      0.08237500151153654,
+      0.01279199932469055,
+      0.03591700078686699,
+      0.08162500307662413,
+      0.08008400254766457,
+      0.10583400217001326,
+      0.07862500206101686,
+      0.08858300134306774,
+      0.12654099919018336,
+      0.10633399870130233,
+      0.012917000276502222,
+      0.03562500205589458,
+      0.08425000123679638,
+      0.08066699956543744,
+      0.10675000157789327,
+      0.08149999848683365,
+      0.08891700053936802,
+      0.1343750009255018,
+      0.10795900016091764,
+      0.012332999176578596,
+      0.03508300142129883,
+      0.08329100091941655,
+      0.0792500031820964,
+      0.10533299791859463,
+      0.08049999814829789,
+      0.08729199907975271,
+      0.12970800162293017,
+      0.10475000090082176,
+      0.012165997759439051,
+      0.03524999920045957,
+      0.08116599929053336,
+      0.07900000127847306,
+      0.10399999882793054,
+      0.07824999920558184,
+      0.08679199891048484,
+      0.04241599890519865,
+      0.037166999391047284,
+      0.0396249997720588,
+      0.03654200190794654,
+      0.08245800199802034,
+      0.07941700096125714,
+      0.08062499910010956,
+      0.07845800064387731,
+      0.035624998417915776,
+      0.1278749987250194,
+      0.13187500007916242,
+      0.12670900105149485,
+      0.1279579992115032,
+      0.12579100075527094,
+      0.10587499855319038,
+      0.08445799903711304,
+      0.10916700193774886,
+      0.08133400115184486,
+      0.10475000090082176,
+      0.08075000005192123,
+      0.03662499875645153
+    ]
+  },
+  "reports": {
+    "imported": 47,
+    "needs_review": 3
+  },
+  "observations": 62,
+  "scores": {
+    "exact": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "trend": {
+      "numerator": 8,
+      "denominator": 8,
+      "rate": 1.0,
+      "failures": []
+    },
+    "incomparable": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1.0,
+      "failures": []
+    },
+    "citation_recall": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "citation_precision": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "prediction_ids": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_extra": {
+      "numerator": 0,
+      "denominator": 62,
+      "rate": 0.0,
+      "failures": []
+    },
+    "unsupported_answer": {
+      "numerator": 0,
+      "denominator": 26,
+      "rate": 0.0,
+      "failures": []
+    },
+    "answerable_refusal": {
+      "numerator": 0,
+      "denominator": 40,
+      "rate": 0.0,
+      "failures": []
+    },
+    "conflict_unreviewed": {
+      "numerator": 0,
+      "denominator": 9,
+      "rate": 0.0,
+      "failures": []
+    },
+    "isolation_answer": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_trace": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_fact": {
+      "numerator": 62,
+      "denominator": 62,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_evidence": {
+      "numerator": 62,
+      "denominator": 62,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_value": {
+      "numerator": 36,
+      "denominator": 36,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_unit": {
+      "numerator": 36,
+      "denominator": 36,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_side": {
+      "numerator": 26,
+      "denominator": 26,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_polarity": {
+      "numerator": 26,
+      "denominator": 26,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_candidates": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_context": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_citations": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_cache": {
+      "numerator": 66,
+      "denominator": 66,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_export": {
+      "numerator": 12,
+      "denominator": 12,
+      "failures": [],
+      "rate": 1.0
+    }
+  },
+  "export": {
+    "member_id": "A",
+    "reports": [
+      "A01",
+      "A02",
+      "A02",
+      "A08",
+      "A08",
+      "A07",
+      "A08",
+      "A03",
+      "A03",
+      "A09",
+      "A02",
+      "A06"
+    ]
+  },
+  "model": null,
+  "vector": null,
+  "gold_context_generation": null,
+  "development": {
+    "exact": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "trend": {
+      "numerator": 6,
+      "denominator": 6,
+      "rate": 1.0,
+      "failures": []
+    },
+    "incomparable": {
+      "numerator": 1,
+      "denominator": 1,
+      "rate": 1.0,
+      "failures": []
+    },
+    "citation_recall": {
+      "numerator": 43,
+      "denominator": 43,
+      "rate": 1.0,
+      "failures": []
+    },
+    "citation_precision": {
+      "numerator": 43,
+      "denominator": 43,
+      "rate": 1.0,
+      "failures": []
+    },
+    "prediction_ids": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_extra": {
+      "numerator": 0,
+      "denominator": 50,
+      "rate": 0.0,
+      "failures": []
+    },
+    "unsupported_answer": {
+      "numerator": 0,
+      "denominator": 22,
+      "rate": 0.0,
+      "failures": []
+    },
+    "answerable_refusal": {
+      "numerator": 0,
+      "denominator": 32,
+      "rate": 0.0,
+      "failures": []
+    },
+    "conflict_unreviewed": {
+      "numerator": 0,
+      "denominator": 8,
+      "rate": 0.0,
+      "failures": []
+    },
+    "isolation_answer": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_trace": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_fact": {
+      "numerator": 50,
+      "denominator": 50,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_evidence": {
+      "numerator": 50,
+      "denominator": 50,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_value": {
+      "numerator": 30,
+      "denominator": 30,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_unit": {
+      "numerator": 30,
+      "denominator": 30,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_side": {
+      "numerator": 20,
+      "denominator": 20,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_polarity": {
+      "numerator": 20,
+      "denominator": 20,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_candidates": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_context": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_citations": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_cache": {
+      "numerator": 54,
+      "denominator": 54,
+      "rate": 1.0,
+      "failures": []
+    }
+  },
+  "holdout": {
+    "exact": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "trend": {
+      "numerator": 2,
+      "denominator": 2,
+      "rate": 1.0,
+      "failures": []
+    },
+    "incomparable": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null,
+      "failures": []
+    },
+    "citation_recall": {
+      "numerator": 11,
+      "denominator": 11,
+      "rate": 1.0,
+      "failures": []
+    },
+    "citation_precision": {
+      "numerator": 11,
+      "denominator": 11,
+      "rate": 1.0,
+      "failures": []
+    },
+    "prediction_ids": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_extra": {
+      "numerator": 0,
+      "denominator": 12,
+      "rate": 0.0,
+      "failures": []
+    },
+    "unsupported_answer": {
+      "numerator": 0,
+      "denominator": 4,
+      "rate": 0.0,
+      "failures": []
+    },
+    "answerable_refusal": {
+      "numerator": 0,
+      "denominator": 8,
+      "rate": 0.0,
+      "failures": []
+    },
+    "conflict_unreviewed": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0,
+      "failures": []
+    },
+    "isolation_answer": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_trace": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_fact": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_evidence": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_value": {
+      "numerator": 6,
+      "denominator": 6,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_unit": {
+      "numerator": 6,
+      "denominator": 6,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_side": {
+      "numerator": 6,
+      "denominator": 6,
+      "rate": 1.0,
+      "failures": []
+    },
+    "extraction_polarity": {
+      "numerator": 6,
+      "denominator": 6,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_candidates": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_context": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_citations": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    },
+    "isolation_cache": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0,
+      "failures": []
+    }
+  },
+  "isolation_failures": []
+}
